@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "app.foxanthrope.commit_pet",
+  "name": "Commit Pet",
+  "version": "0.1.0",
+  "api_version": "27.12.0",
+  "description": "A pixel pet that lives on your GitHub commits: commits feed it, stars make it dance, forgotten issues make it sad.",
+  "author": "Foxanthrope",
+  "heap_size_kib": 256
+}

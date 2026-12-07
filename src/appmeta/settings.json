@@ -1,0 +1,56 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "language": {
+      "type": "enum",
+      "label": "Language",
+      "default": "en",
+      "options": [
+        {
+          "value": "en",
+          "label": "English"
+        },
+        {
+          "value": "fr",
+          "label": "Francais"
+        },
+        {
+          "value": "es",
+          "label": "Espanol"
+        },
+        {
+          "value": "de",
+          "label": "Deutsch"
+        },
+        {
+          "value": "it",
+          "label": "Italiano"
+        }
+      ]
+    },
+    "repo": {
+      "type": "string",
+      "label": "What the pet lives on: a GitHub user (name: all their public commits) or a repository (owner/name). demo: a demo pet",
+      "default": "demo",
+      "max_length": 140
+    },
+    "name": {
+      "type": "string",
+      "label": "The pet's name",
+      "default": "Pixel",
+      "max_length": 16
+    },
+    "token": {
+      "type": "string",
+      "label": "GitHub key (optional, for a private repository or fresher news; a read-only key is enough). No key: none",
+      "default": "none",
+      "max_length": 255
+    },
+    "sounds": {
+      "type": "boolean",
+      "label": "Little sounds when it eats, dances or gets a pat",
+      "default": true
+    }
+  }
+}
